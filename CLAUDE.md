@@ -10,7 +10,7 @@ Idioma: el usuario habla español. Responder, comentar el código y escribir los
 ## 1. Reglas de trabajo
 
 ### Publicar cambios
-- Este repo es el único sitio bueno. La carpeta antigua `Arduino/RobotEquilibrista` (fuera del repo) está obsoleta.
+- Este repo es el único sitio del proyecto. La carpeta antigua `Arduino/RobotEquilibrista` se borró. El sketch auxiliar `MPU_Ejes` sigue fuera del repo, en `Arduino/MPU_Ejes`.
 - Cuando un cambio funciona (compila y, si toca, se ha probado en el robot), hacer commit con un mensaje claro en español y `git push origin main`. El usuario quiere que GitHub esté siempre al día sin pedirlo.
 - Cada cambio de parámetros, comandos, canales o web también actualiza `README.md`, en el mismo commit.
 - **El repo es público.** No subir contraseñas, correos, archivos de compilación (`build/`, `.bin`, `.elf`) ni fotos sueltas. Las fotos van optimizadas en `docs/img/`. La WiFi se guarda en la placa (prefs), nunca en el código.
